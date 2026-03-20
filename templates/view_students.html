@@ -1,0 +1,8 @@
+<h2>Students</h2>
+
+{% for student in students %}
+    <p>{{ student.name }} - {{ student.department }}</p>
+    <a href="/edit/{{ student._id }}">Edit</a>
+    <a href="/delete/{{ student._id }}">Delete</a>
+    <hr>
+{% endfor %}
